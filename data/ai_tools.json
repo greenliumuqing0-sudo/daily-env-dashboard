@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-25T03:31:21.294657",
+  "last_updated": "2026-12-26T03:29:49.934735",
   "tools": [
     {
       "name": "Google Earth Engine",
@@ -12,24 +12,24 @@
       "stars": "N/A"
     },
     {
-      "name": "xeofs",
-      "summary": "Comprehensive EOF analysis in Python with xarray: A versatile, multidimensional,...",
-      "usefulness": "这个climate-analysis相关的Python项目特别适用于环境数据分析和地理空间处理任务。对于环境科学学生来说，它提供了实际的工具和方法来处理复杂的环境数据集。",
-      "technical": "基于Python开发，在GitHub上有136个星标。可通过pip安装，与pandas、numpy、matplotlib等科学计算库无缝集成。支持Jupyter Notebook环境。",
-      "category": "programming",
-      "difficulty": "中级",
-      "link": "https://github.com/xarray-contrib/xeofs",
-      "stars": 136
-    },
-    {
       "name": "phonometry",
       "summary": "Standards-conformant acoustics library for Python: measurement and metrology, bu...",
       "usefulness": "这个environmental-data相关的Python项目特别适用于环境数据分析和地理空间处理任务。对于环境科学学生来说，它提供了实际的工具和方法来处理复杂的环境数据集。",
-      "technical": "基于Python开发，在GitHub上有145个星标。可通过pip安装，与pandas、numpy、matplotlib等科学计算库无缝集成。支持Jupyter Notebook环境。",
+      "technical": "基于Python开发，在GitHub上有146个星标。可通过pip安装，与pandas、numpy、matplotlib等科学计算库无缝集成。支持Jupyter Notebook环境。",
       "category": "programming",
       "difficulty": "中级",
       "link": "https://github.com/jmrplens/phonometry",
-      "stars": 145
+      "stars": 146
+    },
+    {
+      "name": "climate_indices",
+      "summary": "Climate indices for multi- and compound-hazard monitoring (drought, flood, wildf...",
+      "usefulness": "这个climate-analysis相关的Python项目特别适用于环境数据分析和地理空间处理任务。对于环境科学学生来说，它提供了实际的工具和方法来处理复杂的环境数据集。",
+      "technical": "基于Python开发，在GitHub上有478个星标。可通过pip安装，与pandas、numpy、matplotlib等科学计算库无缝集成。支持Jupyter Notebook环境。",
+      "category": "programming",
+      "difficulty": "中级",
+      "link": "https://github.com/monocongo/climate_indices",
+      "stars": 478
     },
     {
       "name": "QGIS",
